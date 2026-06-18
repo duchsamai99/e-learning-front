@@ -1,0 +1,1 @@
+import{ab as a,K as e}from"./index-CN9HJPJe.js";const i=a("categories",{state:()=>({categories:[],loading:!1}),actions:{async fetch(){this.loading=!0;try{const{data:t}=await e.list();this.categories=t}finally{this.loading=!1}}}});export{i as u};
